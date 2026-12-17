@@ -1,0 +1,29 @@
+import unittest
+
+from core.event_loop import EventLoop
+from core.connection_pool import ConnectionPool
+from core.network_handler import NetworkHandler
+
+class TestRunner(unittest.TestCase):
+    def test_asyncio_epoll(self):
+        loop = EventLoop()
+        pool = ConnectionPool()
+        handler = NetworkHandler()
+        # Add test cases for asyncio_epoll
+
+    def test_asyncio_kqueue(self):
+        loop = EventLoop()
+        pool = ConnectionPool()
+        handler = NetworkHandler()
+        # Add test cases for asyncio_kqueue
+
+    def test_connection_pool(self):
+        pool = ConnectionPool()
+        # Add test cases for connection_pool
+
+    def test_network_handler(self):
+        handler = NetworkHandler()
+        # Add test cases for network_handler
+
+if __name__ == '__main__':
+    unittest.main()
